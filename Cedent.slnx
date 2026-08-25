@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/Cedent/Cedent.csproj" />
+  <Project Path="src/Cedent.Cli/Cedent.Cli.csproj" />
+  <Project Path="tests/Cedent.Tests/Cedent.Tests.csproj" />
+</Solution>

@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>Cedent</RootNamespace>
+    <AssemblyName>Cedent</AssemblyName>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <!--
+      CS1591 wants a doc comment on every public member. On a record with eight named
+      properties that means writing the property name back in prose eight times. Comments here
+      explain decisions and actuarial conventions, not signatures; a rule that forces one
+      everywhere trains people to write noise and then to stop reading any of it. Every other
+      warning stays an error.
+    -->
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+</Project>
