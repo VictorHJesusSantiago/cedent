@@ -1,0 +1,21 @@
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.vscode/
+.idea/
+
+# Test and coverage output.
+TestResults/
+*.trx
+*.coverage
+coverage*.xml
+coverage*.json
+
+# Simulation output. A run is reproducible from its seed, so the numbers are
+# never the artefact worth keeping -- the seed is.
+runs/
+*.csv.out
+
+.DS_Store
