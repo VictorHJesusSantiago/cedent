@@ -93,13 +93,22 @@ public static class Program
 
         plan.Add(RatingFactor.Categorical("vehicle group", "group", new Dictionary<string, double>
         {
-            ["1-5"] = 0.72, ["6-10"] = 0.90, ["11-20"] = 1.00, ["21-30"] = 1.38, ["31-50"] = 2.10,
+            ["1-5"] = 0.72,
+            ["6-10"] = 0.90,
+            ["11-20"] = 1.00,
+            ["21-30"] = 1.38,
+            ["31-50"] = 2.10,
         }));
 
         plan.Add(RatingFactor.Categorical("no claims discount", "ncd",
             new Dictionary<string, double>
             {
-                ["0"] = 1.00, ["1"] = 0.85, ["2"] = 0.75, ["3"] = 0.68, ["4"] = 0.62, ["5+"] = 0.55,
+                ["0"] = 1.00,
+                ["1"] = 0.85,
+                ["2"] = 0.75,
+                ["3"] = 0.68,
+                ["4"] = 0.62,
+                ["5+"] = 0.55,
             }));
 
         plan.Commission = 0.15;
